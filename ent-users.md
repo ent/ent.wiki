@@ -1,3 +1,3 @@
-# Companies currently using ent throughout the world
+# Companies currently using ent
 
 - Facebook
