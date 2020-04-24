@@ -1,1 +1,0 @@
-[shanbay.com](https://github.com/shanbay/gobay)
