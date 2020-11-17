@@ -1,7 +1,7 @@
 # Companies currently using ent
 
-- Facebook
-- [magma](https://github.com/facebookincubator/magma)
+- [Facebook](http://connectivity.fb.com/)
+- [Magma](https://github.com/facebookincubator/magma)
 - [shanbay.com](https://github.com/shanbay/gobay)
 - [Outreach](https://outreach.io)
 - [Triton Media](https://triton.media)
