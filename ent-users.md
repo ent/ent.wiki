@@ -7,3 +7,4 @@
 - [Triton Media](https://triton.media)
 - [Crowdsec](https://github.com/crowdsecurity/crowdsec)
 - [Airheart](https://airheart.com)
+- [PrimeDATA.AI](https://primedata.ai)
