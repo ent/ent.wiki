@@ -8,3 +8,4 @@
 - [Crowdsec](https://github.com/crowdsecurity/crowdsec)
 - [Airheart](https://airheart.com)
 - [PrimeDATA.AI](https://primedata.ai)
+- [Fabius](https://www.fabius.io/)
