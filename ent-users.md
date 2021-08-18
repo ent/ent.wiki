@@ -9,3 +9,4 @@
 - [Airheart](https://airheart.com)
 - [PrimeDATA.AI](https://primedata.ai)
 - [Fabius](https://www.fabius.io/)
+- [Foyernet](https://foyernet.com/)
