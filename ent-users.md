@@ -10,3 +10,4 @@
 - [PrimeDATA.AI](https://primedata.ai)
 - [Fabius](https://www.fabius.io/)
 - [Foyernet](https://foyernet.com/)
+- [Jasper](https://jasper.io/)
