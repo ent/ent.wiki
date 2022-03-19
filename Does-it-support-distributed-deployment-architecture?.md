@@ -1,1 +1,0 @@
-Does it support distributed deployment architecture?
