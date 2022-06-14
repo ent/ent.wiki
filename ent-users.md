@@ -11,3 +11,4 @@
 - [Fabius](https://www.fabius.io/)
 - [Foyernet](https://foyernet.com/)
 - [Jasper](https://jasper.io/)
+- [U-NXT](https://video.unext.jp/)
