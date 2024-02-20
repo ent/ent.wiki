@@ -12,3 +12,4 @@
 - [Foyernet](https://foyernet.com/)
 - [Jasper](https://jasper.io/)
 - [U-NXT](https://video.unext.jp/)
+- [Cable](https://cable.tech)
